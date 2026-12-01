@@ -24,12 +24,11 @@
       <div>
         <span class="ix-kicker">marketing hub</span>
         <h1>TechNext <span>Ads Library</span></h1>
-        <p class="ix-lead">Every paid ad we have made: the poster, the words, where it points and whether it is on. Plus the steps to check live ads yourself.</p>
+        <p class="ix-lead">The paid ads running now: the poster, the words and where each one points. Plus the steps to check live ads yourself.</p>
       </div>
       <dl class="ix-stats">
         <div><dt>ads</dt><dd data-n="all">0</dd></div>
         <div><dt>live</dt><dd data-n="live">0</dd></div>
-        <div><dt>paused</dt><dd data-n="paused">0</dd></div>
       </dl>
     </div>
   </div>
@@ -40,13 +39,12 @@
     <div class="ix-bar-1">
       <div class="ix-tabs al-tabs" role="tablist" aria-label="Library sections" id="tabs">
         <button type="button" class="ix-tab" role="tab" data-t="ads" aria-pressed="true">Ads<span id="tn-ads">0</span></button>
-        <button type="button" class="ix-tab" role="tab" data-t="google" aria-pressed="false">Google Ads</button>
         <button type="button" class="ix-tab" role="tab" data-t="how" aria-pressed="false">How to check live ads</button>
       </div>
       <label class="ix-q" id="qbox"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg><input id="q" type="search" placeholder="Search ads" aria-label="Search the ads"><kbd>/</kbd></label>
     </div>
     <div class="ix-bar-2" id="filters">
-      <div class="ix-chips" role="group" aria-label="Status" id="fs"><span class="ix-lbl">Status</span></div>
+      <div class="ix-chips" role="group" aria-label="Status" id="fs" hidden><span class="ix-lbl">Status</span></div>
       <div class="ix-chips" role="group" aria-label="Angle" id="fa"><span class="ix-lbl">Angle</span></div>
     </div>
   </div>
@@ -54,9 +52,9 @@
   <!-- TAB 1: ADS -->
   <section class="al-panel" id="p-ads" aria-label="Ads">
     <p class="ix-count" role="status" aria-live="polite"><span id="count"></span><button type="button" class="ix-clear" id="clear" hidden>Clear filters</button></p>
-    <p class="al-note"><b>Status as of <span id="asof"></span>.</b> Newest first. Retired and older ads show the wording they ran with. If a status looks wrong, check it in Ads Manager (see the third tab).</p>
+    <p class="al-note"><b>Status as of <span id="asof"></span>.</b> Active ads only, newest first. If an ad is missing or no longer running, check it in Ads Manager (see the second tab).</p>
     <div class="al-grid" id="grid"></div>
-    <div class="al-empty" id="empty" hidden><b>No ad matches.</b><p>Try another status or angle, or clear the search.</p></div>
+    <div class="al-empty" id="empty" hidden><b>No ad matches.</b><p>Try another angle, or clear the search.</p></div>
   </section>
 
   <!-- TAB 2: GOOGLE ADS -->

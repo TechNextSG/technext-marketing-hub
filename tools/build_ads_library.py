@@ -356,6 +356,8 @@ def changelog():
 
 
 def main():
+    # Owner 1 Dec 2026: show only current active ads
+    ADS[:] = [a for a in ADS if a['status'] == 'live']
     make_images()
     data = dict(asof=ASOF, ads=ADS, google=google())
     js = 'window.ADS_LIB=' + json.dumps(data, ensure_ascii=True, indent=1) + ';\n'
