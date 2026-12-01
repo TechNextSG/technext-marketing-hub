@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1E4691">
+<meta name="color-scheme" content="light">
+<title>TechNext Ads Library</title>
+<meta name="description" content="Every TechNext paid ad in one place: Facebook and Instagram posters, copy, status and landing pages, the Google Ads campaign, and how to check live ads in Ads Manager.">
+<link rel="icon" type="image/png" href="assets/logo/technext-brandmark-blue.png">
+<link rel="stylesheet" href="https://technextsg.github.io/technext-presentations/assets/fonts.css?v=39">
+<link rel="stylesheet" href="assets/launcher.css?v=1">
+<link rel="stylesheet" href="assets/ads/library/ads-library.css?v=1">
+</head>
+<body>
+<header class="ix-hero">
+  <div class="ix-wrap">
+    <div class="ix-top">
+      <a class="ix-logo" href="https://technext.asia/" target="_blank" rel="noopener"><img src="https://technextsg.github.io/technext-presentations/assets/img/logo-horizontal-white.png" alt="TechNext" width="200" height="40"></a>
+      <nav><a class="ix-guide-link" href="index.html">All tools</a></nav>
+    </div>
+    <div class="ix-hero-row">
+      <div>
+        <span class="ix-kicker">marketing hub</span>
+        <h1>TechNext <span>Ads Library</span></h1>
+        <p class="ix-lead">Every paid ad we have made: the poster, the words, where it points and whether it is on. Plus the steps to check live ads yourself.</p>
+      </div>
+      <dl class="ix-stats">
+        <div><dt>ads</dt><dd data-n="all">0</dd></div>
+        <div><dt>live</dt><dd data-n="live">0</dd></div>
+        <div><dt>paused</dt><dd data-n="paused">0</dd></div>
+      </dl>
+    </div>
+  </div>
+</header>
+
+<main class="ix-wrap">
+  <div class="ix-bar" role="search" aria-label="Filter the ads">
+    <div class="ix-bar-1">
+      <div class="ix-tabs al-tabs" role="tablist" aria-label="Library sections" id="tabs">
+        <button type="button" class="ix-tab" role="tab" data-t="ads" aria-pressed="true">Ads<span id="tn-ads">0</span></button>
+        <button type="button" class="ix-tab" role="tab" data-t="google" aria-pressed="false">Google Ads</button>
+        <button type="button" class="ix-tab" role="tab" data-t="how" aria-pressed="false">How to check live ads</button>
+      </div>
+      <label class="ix-q" id="qbox"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg><input id="q" type="search" placeholder="Search ads" aria-label="Search the ads"><kbd>/</kbd></label>
+    </div>
+    <div class="ix-bar-2" id="filters">
+      <div class="ix-chips" role="group" aria-label="Status" id="fs"><span class="ix-lbl">Status</span></div>
+      <div class="ix-chips" role="group" aria-label="Angle" id="fa"><span class="ix-lbl">Angle</span></div>
+    </div>
+  </div>
+
+  <!-- TAB 1: ADS -->
+  <section class="al-panel" id="p-ads" aria-label="Ads">
+    <p class="ix-count" role="status" aria-live="polite"><span id="count"></span><button type="button" class="ix-clear" id="clear" hidden>Clear filters</button></p>
+    <p class="al-note"><b>Status as of <span id="asof"></span>.</b> Newest first. Retired and older ads show the wording they ran with. If a status looks wrong, check it in Ads Manager (see the third tab).</p>
+    <div class="al-grid" id="grid"></div>
+    <div class="al-empty" id="empty" hidden><b>No ad matches.</b><p>Try another status or angle, or clear the search.</p></div>
+  </section>
+
+  <!-- TAB 2: GOOGLE ADS -->
+  <section class="al-panel" id="p-google" aria-label="Google Ads" hidden>
+    <h2 class="al-h2">Google Ads</h2>
+    <p class="al-sub">One Search campaign. All copy leads with BIR CAS and the 5 Days* offer, with no Odoo or ERP wording.</p>
+    <div class="al-camp" id="gcamp"></div>
+    <div class="al-tablewrap"><table class="al-table">
+      <thead><tr><th>Ad group</th><th>Headlines (up to 15)</th><th>Descriptions</th><th>Landing page and status</th></tr></thead>
+      <tbody id="gbody"></tbody>
+    </table></div>
+    <ul class="al-notes" id="gnotes"></ul>
+    <div class="al-extra" id="gextra"></div>
+  </section>
+
+  <!-- TAB 3: HOW TO CHECK -->
+  <section class="al-panel" id="p-how" aria-label="How to check live ads" hidden>
+    <h2 class="al-h2">How to check live ads</h2>
+    <p class="al-sub">Plain steps for Meta Ads Manager, where our Facebook and Instagram ads run. About five minutes. You only look, you do not change anything.</p>
+    <div class="al-how">
+      <ol class="al-steps">
+        <li><h3>Open Ads Manager</h3><p>Go to <a href="https://business.facebook.com/adsmanager/manage/ads" target="_blank" rel="noopener">business.facebook.com</a>, log in, then choose <b>Ads Manager</b> from the menu (or use the link).</p></li>
+        <li><h3>Pick the TechNext ad account</h3><p>Top left, open the account list and choose the <b>TechNext Marketing</b> ad account. If you cannot see it, ask Rico to add you.</p></li>
+        <li><h3>Open the Ads tab and show only active ads</h3><p>Click <b>Ads</b> (next to Campaigns and Ad sets). Click <b>Filter</b>, choose <b>Delivery</b>, then <b>Active</b>. The list now shows the ads that are running. An ad marked <b>In review</b> is waiting for Meta and is not delivering yet.</p></li>
+        <li><h3>Set the date range</h3><p>Top right, click the date box. Use <b>Last 7 days</b> for a quick look. For a whole ad, choose <b>Custom</b> and use its start date from the card in this library. Compare ads over the same dates.</p></li>
+        <li><h3>Show the right columns</h3><p>Click <b>Columns</b>, then <b>Customize columns</b>, and tick these six:</p>
+          <ul><li>Results</li><li>Cost per result</li><li>Amount spent</li><li>Reach</li><li>CTR (link click-through rate)</li><li>Frequency</li></ul>
+          <p>Click <b>Save as preset</b> and name it &ldquo;Ads Library check&rdquo; so it is one click next time.</p></li>
+        <li><h3>Break the numbers down by placement</h3><p>Click <b>Breakdown</b>, then <b>By delivery</b>, then <b>Placement</b>. You now see where the ad showed, for example Facebook Feed, Reels or Instagram. Look at which placement gives results at a lower cost per result. Switch the breakdown off when you are done.</p></li>
+        <li><h3>Open an ad preview</h3><p>Tick the ad&rsquo;s row, then click the <b>eye icon</b> (Preview) at the top of the table, or click the ad name and choose <b>Preview</b>. Pick Facebook Feed or Instagram Feed to see it as a person sees it. The share icon in the preview gives the link to the live post.</p>
+          <p class="al-warn">Look, do not edit. Do not click the pencil (Edit) on an active ad: it can create a draft, and changing the picture, words or link can create a new post and reset the likes. Ask Rico first.</p></li>
+        <li><h3>Spot the top performers</h3><p>Click the <b>Cost per result</b> column heading to sort from lowest to highest. A top performer is the ad with the lowest cost per result <b>and at least 5 results</b>. Ignore ads with fewer than 5 results, because one lucky lead makes the number look better than it is.</p>
+          <p>Then check that those leads are real. Open the CRM and look for the ad by its tracking name (the <b>utm_content</b> in the lead&rsquo;s source). Meta can count form leads that turn out to be spam.</p></li>
+        <li><h3>Compare with this library</h3><p>If an ad is on in Ads Manager but shown here as paused or ended (or the other way round), tell Rico so this page can be corrected.</p></li>
+      </ol>
+      <aside class="al-side">
+        <div class="al-box"><h3>Quick links</h3>
+          <div class="al-btnrow">
+            <a class="ix-btn ix-btn--p" href="https://business.facebook.com/adsmanager/manage/ads" target="_blank" rel="noopener">Ads Manager</a>
+            <a class="ix-btn" href="ads-change-log.html">Paid ads change log</a>
+            <a class="ix-btn" href="https://ads.google.com/" target="_blank" rel="noopener">Google Ads</a>
+          </div>
+        </div>
+        <div class="al-box"><h3>The change log</h3><p>Every change we made to a paid ad (what, when and who asked for it) is in the <a href="ads-change-log.html">paid ads change log</a>. Check it first when an ad behaves differently from last week.</p></div>
+        <div class="al-box"><h3>Google Ads in short</h3><p>Go to ads.google.com and open the <b>TechNext Asia</b> account. Click <b>Campaigns</b> and read the <b>Status</b> column. Click <b>Ads &amp; assets</b> to see the ad text.</p></div>
+        <div class="al-box"><h3>Poster files</h3><p>The poster files named on each card are in the Marketing shared drive, folder <b>Facebook Ads (Oct-Dec)</b>. The angle test ads are in <b>33. BIR CAS Angle Test Ads</b>.</p></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div class="al-lb" id="lb" role="dialog" aria-modal="true" aria-label="Poster" hidden>
+  <button type="button" class="x" id="lbx" aria-label="Close">&times;</button>
+  <button type="button" class="pv" id="lbp" aria-label="Previous image">&lsaquo;</button>
+  <figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure>
+  <button type="button" class="nx" id="lbn" aria-label="Next image">&rsaquo;</button>
+</div>
+
+<footer class="ix-foot">
+  <div class="ix-wrap">
+    <span>TechNext Pte. Ltd. &middot; Marketing Hub &middot; internal use &middot; statuses as of 1 Dec 2026</span>
+    <a href="https://github.com/TechNextSG/technext-marketing-hub" target="_blank" rel="noopener">Edit this page</a>
+  </div>
+</footer>
+
+<script src="assets/ads/library/ads-library-data.js?v=1"></script>
+<script>
+(function(){
+  "use strict";
+  var D=window.ADS_LIB,A=D.ads,G=D.google;
+  var ST=[["live","Live"],["paused","Paused"],["ended","Ended"],["draft","Draft / retired"]];
+  var STN={live:"Live",paused:"Paused",ended:"Ended",draft:"Draft / retired"};
+  var AN=["BIR CAS","E-invoicing","5 Days*","Deadline"];
+  var fs="",fa="",tab="ads";
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function $(s){return document.querySelector(s)}
+  function count(k){return A.filter(function(a){return a.status===k}).length}
+
+  /* hero numbers + chips */
+  [].forEach.call(document.querySelectorAll("[data-n]"),function(e){var k=e.getAttribute("data-n");e.textContent=k==="all"?A.length:count(k)});
+  $("#tn-ads").textContent=A.length;$("#asof").textContent=D.asof;
+  function chip(g,v,label,n){return '<button type="button" class="ix-chip" data-g="'+g+'" data-v="'+esc(v)+'" aria-pressed="false">'+esc(label)+(n!=null?" ("+n+")":"")+'</button>'}
+  $("#fs").insertAdjacentHTML("beforeend",chip("s","","All",A.length).replace('aria-pressed="false"','aria-pressed="true"')+ST.map(function(s){return chip("s",s[0],s[1],count(s[0]))}).join(""));
+  $("#fa").insertAdjacentHTML("beforeend",chip("a","","All",null).replace('aria-pressed="false"','aria-pressed="true"')+AN.map(function(a){return chip("a",a,a,A.filter(function(x){return x.angles.indexOf(a)>-1}).length)}).join(""));
+
+  /* cards */
+  function row(k,v,code){return v?'<dt>'+k+'</dt><dd>'+(code?'<code>'+esc(v)+'</code>':esc(v))+'</dd>':''}
+  function card(a,i){
+    var im=a.images[0],multi=a.images.length>1;
+    var landing=/^(technext|www)\./.test(a.landing)?'<a href="https://'+esc(a.landing)+'" target="_blank" rel="noopener"><code>'+esc(a.landing)+'</code></a>':esc(a.landing);
+    var words=[a.label,a.id,a.group,a.headline,a.description,a.primary,a.campaign,a.landing,a.poster,STN[a.status],a.angles.join(" "),a.cta].join(" ").toLowerCase();
+    return '<article class="al-card" data-s="'+a.status+'" data-a="'+esc(a.angles.join("|"))+'" data-w="'+esc(words)+'">'+
+      '<button type="button" class="al-thumb" data-i="'+i+'" aria-label="View full poster for '+esc(a.label)+'"><img src="'+esc(im.thumb)+'" width="'+im.w+'" height="'+im.h+'" alt="Poster for '+esc(a.label)+': '+esc(a.headline)+'" loading="lazy">'+
+      '</button>'+
+      '<div class="al-body"><p class="al-top"><span class="al-st" data-s="'+a.status+'">'+STN[a.status]+'</span><span class="al-multi">'+(multi?a.images.length+' images, click to browse':'Click the poster to enlarge')+'</span></p><p class="al-num"><b>'+esc(a.label)+'</b><span>'+esc(a.group)+'</span></p>'+
+      '<h3>'+esc(a.headline||a.group)+'</h3>'+(a.description?'<p class="al-desc">'+esc(a.description)+'</p>':'')+
+      '<p class="al-tags">'+a.angles.map(function(x){return '<span class="al-tag">'+esc(x)+'</span>'}).join("")+'</p>'+
+      '<details class="al-more"><summary>Primary text</summary><p class="al-text">'+esc(a.primary)+'</p></details>'+
+      '<dl class="al-dl">'+row("Button",a.cta)+'<dt>Landing</dt><dd>'+landing+'</dd>'+row("Campaign",a.campaign)+row("Start",a.start)+row("End",a.end)+row("Poster",a.poster,true)+'</dl>'+
+      (a.note?'<p class="al-flag">'+esc(a.note)+'</p>':'')+'</div></article>'}
+  $("#grid").innerHTML=A.map(card).join("");
+
+  /* filtering */
+  var q=$("#q");
+  function apply(){
+    var s=q.value.trim().toLowerCase(),n=0;
+    [].forEach.call(document.querySelectorAll(".al-card"),function(c){
+      var ok=(!fs||c.getAttribute("data-s")===fs)&&(!fa||c.getAttribute("data-a").split("|").indexOf(fa)>-1)&&(!s||c.getAttribute("data-w").indexOf(s)>-1);
+      c.hidden=!ok;if(ok)n++});
+    var on=fs||fa||s;
+    $("#count").textContent=on?n+" of "+A.length+" ads":"All "+A.length+" ads, newest first";
+    $("#clear").hidden=!on;$("#empty").hidden=!!n;
+  }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".ix-chip");if(!b)return;
+    var g=b.getAttribute("data-g"),v=b.getAttribute("data-v");
+    if(g==="s")fs=v;else fa=v;
+    [].forEach.call(b.parentNode.querySelectorAll(".ix-chip"),function(x){x.setAttribute("aria-pressed",x===b)});apply()});
+  q.addEventListener("input",apply);
+  $("#clear").onclick=function(){q.value="";fs=fa="";[].forEach.call(document.querySelectorAll(".ix-chip"),function(x){x.setAttribute("aria-pressed",x.getAttribute("data-v")==="")});apply()};
+
+  /* tabs */
+  function show(t){
+    tab=t;
+    [].forEach.call($("#tabs").children,function(x){x.setAttribute("aria-pressed",x.getAttribute("data-t")===t);x.setAttribute("aria-selected",x.getAttribute("data-t")===t)});
+    ["ads","google","how"].forEach(function(k){$("#p-"+k).hidden=k!==t});
+    $("#filters").hidden=t!=="ads";$("#qbox").hidden=t!=="ads";
+    try{history.replaceState(null,"",t==="ads"?location.pathname+location.search:"#"+t)}catch(x){}
+  }
+  $("#tabs").addEventListener("click",function(e){var b=e.target.closest(".ix-tab");if(b)show(b.getAttribute("data-t"))});
+  var h=(location.hash||"").replace("#","");show(h==="google"||h==="how"?h:"ads");
+
+  /* google */
+  var c=G.campaign;
+  $("#gcamp").innerHTML='<b>'+esc(c.name)+'</b><span class="al-pill">'+esc(c.status)+'</span><span>'+esc(c.type)+'</span><span>'+esc(c.place)+'</span><span>'+esc(c.dates)+'</span><span style="flex-basis:100%">'+esc(c.statusNote)+'</span>';
+  $("#gbody").innerHTML=G.ads.map(function(a){
+    return '<tr><td data-l="Ad group"><b>'+esc(a.adgroup)+'</b><small>'+esc(a.ad)+'</small></td>'+
+      '<td data-l="Headlines"><ol>'+a.headlines.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ol><small>'+esc(a.pinned)+'</small></td>'+
+      '<td data-l="Descriptions"><ol>'+a.descriptions.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ol></td>'+
+      '<td data-l="Landing page and status"><a href="https://'+esc(a.url)+'" target="_blank" rel="noopener"><code>'+esc(a.url)+'</code></a><small>Display path '+esc(a.path)+'</small><span class="al-st2">'+esc(a.status)+'</span></td></tr>'}).join("");
+  $("#gnotes").innerHTML=G.notes.map(function(n){return '<li>'+esc(n)+'</li>'}).join("");
+  $("#gextra").innerHTML=
+    '<div class="al-box"><h3>Sitelinks</h3><ul>'+G.sitelinks.map(function(s){return '<li><b>'+esc(s.title)+'</b><br><small>'+esc(s.l1)+' / '+esc(s.l2)+'</small></li>'}).join("")+'</ul></div>'+
+    '<div class="al-box"><h3>Callouts</h3><ul>'+G.callouts.map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ul><h3 style="margin-top:14px">Structured snippet</h3><p style="margin:0;font-size:14px"><b>'+esc(G.snippet.header)+':</b> '+G.snippet.values.map(esc).join(", ")+'</p></div>';
+
+  /* lightbox */
+  var lb=$("#lb"),li=$("#lbi"),lc=$("#lbc"),cur=null,idx=0,opener=null;
+  function lbShow(){var im=cur.images[idx];li.src=im.full;li.alt="Poster for "+cur.label+": "+cur.headline;
+    lc.textContent=cur.label+" - "+(cur.headline||cur.group)+(cur.images.length>1?"  ("+(idx+1)+" of "+cur.images.length+")":"");
+    $("#lbp").hidden=$("#lbn").hidden=cur.images.length<2}
+  function lbOpen(a,btn){cur=a;idx=0;opener=btn;lbShow();lb.hidden=false;document.body.style.overflow="hidden";$("#lbx").focus()}
+  function lbClose(){lb.hidden=true;li.removeAttribute("src");document.body.style.overflow="";if(opener)opener.focus()}
+  $("#grid").addEventListener("click",function(e){var b=e.target.closest(".al-thumb");if(b)lbOpen(A[+b.getAttribute("data-i")],b)});
+  $("#lbx").onclick=lbClose;lb.addEventListener("click",function(e){if(e.target===lb)lbClose()});
+  $("#lbp").onclick=function(){idx=(idx+cur.images.length-1)%cur.images.length;lbShow()};
+  $("#lbn").onclick=function(){idx=(idx+1)%cur.images.length;lbShow()};
+  document.addEventListener("keydown",function(e){
+    if(!lb.hidden){if(e.key==="Escape")lbClose();else if(e.key==="ArrowLeft"&&cur.images.length>1)$("#lbp").click();else if(e.key==="ArrowRight"&&cur.images.length>1)$("#lbn").click();return}
+    if(e.key==="/"&&tab==="ads"&&document.activeElement!==q&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();q.focus()}
+    if(e.key==="Escape"&&document.activeElement===q){q.value="";apply();q.blur()}});
+  apply();
+})();
+</script>
+</body>
+</html>
